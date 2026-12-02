@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.73.0](https://github.com/trycua/cua/compare/cua-driver-rs-v0.72.0...cua-driver-rs-v0.73.0) (2026-12-02)
+
+
+### Features
+
+* **cua-driver:** print an OpenCode V2 MCP config ([#9095](https://github.com/trycua/cua/issues/9095)) ([e8744b6](https://github.com/trycua/cua/commit/e8744b69106dbbb6cc9ddb7f748cf386bd74dc90))
+* **cua-driver:** support tiled niri windows and multi-output capture ([#9096](https://github.com/trycua/cua/issues/9096)) ([25d7374](https://github.com/trycua/cua/commit/25d7374280170e69024139538de7fc2394218801))
+
+
+### Bug Fixes
+
+* **cua-driver:** a macOS terminal confirms typed text only by a copy its scrollback did not already hold ([#9106](https://github.com/trycua/cua/issues/9106)) ([6d21696](https://github.com/trycua/cua/commit/6d216968fb23583eb105fcb1170b77e0db3b4449))
+* **cua-driver:** don't report a macOS press as failed when it closed its own window ([#8432](https://github.com/trycua/cua/issues/8432)) ([3f6372c](https://github.com/trycua/cua/commit/3f6372c9f55eb7531ff535d096f541ccc33ecb90))
+* **cua-driver:** Hermes mcp-config snippet no longer repeats mcp_servers ([#9107](https://github.com/trycua/cua/issues/9107)) ([f1aaad1](https://github.com/trycua/cua/commit/f1aaad1a373016e7c8187ac07a58be1aa8b44b4a))
+* **cua-driver:** keep the daemon answering while browser cleanup runs ([#9099](https://github.com/trycua/cua/issues/9099)) ([a34d795](https://github.com/trycua/cua/commit/a34d795356a634a8b8f32ef2027ea3a3c74512ce))
+* **cua-driver:** list macOS modal panels in list_windows without a pid ([#9093](https://github.com/trycua/cua/issues/9093)) ([33006d2](https://github.com/trycua/cua/commit/33006d2b1c80839ffc639fac0a87e50cca5a5348))
+* **cua-driver:** never advise a foreground retry for an unconfirmed macOS terminal insert ([#8396](https://github.com/trycua/cua/issues/8396)) ([554928a](https://github.com/trycua/cua/commit/554928accd6be8b3dd802f0ebd3691b162d9bbb2))
+
 ## [0.72.0](https://github.com/trycua/cua/compare/cua-driver-rs-v0.71.1...cua-driver-rs-v0.72.0) (2026-12-02)
 
 
